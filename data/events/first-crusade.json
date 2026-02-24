@@ -1,0 +1,1 @@
+{"id":"first-crusade","name":"第一次十字军东征","year":1096,"characters":["charlemagne"],"importance":"major","narrative":"events/first-crusade.md","relatedEvents":["black-death"],"scenes":[{"id":"jerusalem","title":"攻陷耶路撒冷","hasDialogue":true}]}

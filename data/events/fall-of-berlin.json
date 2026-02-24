@@ -1,0 +1,1 @@
+{"id":"fall-of-berlin","name":"柏林陷落","year":1945,"characters":["hitler","churchill"],"importance":"major","narrative":"events/fall-of-berlin.md","relatedEvents":["iron-curtain"],"scenes":[{"id":"reichstag","title":"国会大厦红旗","hasDialogue":true}]}

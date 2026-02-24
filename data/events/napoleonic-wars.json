@@ -1,0 +1,1 @@
+{"id":"napoleonic-wars","name":"拿破仑战争","year":1805,"characters":["napoleon"],"importance":"major","narrative":"events/napoleonic-wars.md","relatedEvents":["battle-of-waterloo"],"scenes":[{"id":"austerlitz","title":"奥斯特里茨之战","hasDialogue":true}]}

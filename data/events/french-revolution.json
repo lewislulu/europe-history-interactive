@@ -1,0 +1,1 @@
+{"id":"french-revolution","name":"法国大革命","year":1789,"characters":["napoleon","voltaire"],"importance":"major","narrative":"events/french-revolution.md","relatedEvents":["napoleonic-wars"],"scenes":[{"id":"bastille","title":"攻占巴士底狱","hasDialogue":true}]}

@@ -1,0 +1,104 @@
+{
+  "title": "欧洲历史 · 从古希腊到欧盟",
+  "timeRange": [-500, 1993],
+  "eras": [
+    { "name": "古典时代", "start": -500, "end": 476 },
+    { "name": "中世纪", "start": 476, "end": 1453 },
+    { "name": "文艺复兴", "start": 1300, "end": 1600 },
+    { "name": "宗教改革与大航海", "start": 1500, "end": 1648 },
+    { "name": "启蒙与革命", "start": 1648, "end": 1815 },
+    { "name": "民族主义与帝国", "start": 1815, "end": 1914 },
+    { "name": "两次世界大战", "start": 1914, "end": 1945 },
+    { "name": "冷战与统一", "start": 1945, "end": 1993 }
+  ],
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "古典时代",
+      "subtitle": "希腊民主与罗马帝国",
+      "timeRange": [-500, 476],
+      "description": "古希腊创立民主制度和哲学传统，亚历山大大帝建立横跨三洲的帝国。罗马从城邦崛起为地中海霸主，凯撒跨越卢比孔河改变了共和体制，最终西罗马帝国在蛮族入侵中覆灭。",
+      "characters": ["alexander", "caesar", "augustus"],
+      "events": ["athenian-democracy", "battle-of-thermopylae", "alexander-conquests", "crossing-rubicon", "fall-of-rome"],
+      "coverColor": "#1a5276"
+    },
+    {
+      "id": "ch2",
+      "number": 2,
+      "title": "中世纪",
+      "subtitle": "信仰、骑士与十字军",
+      "timeRange": [476, 1453],
+      "description": "查理曼大帝统一西欧，教皇权力鼎盛。十字军东征持续两百年，黑死病夺走三分之一欧洲人口。拜占庭帝国坚守千年，最终君士坦丁堡陷落。",
+      "characters": ["charlemagne", "joan-of-arc"],
+      "events": ["charlemagne-coronation", "first-crusade", "magna-carta", "black-death", "fall-of-constantinople"],
+      "coverColor": "#6c3483"
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": "文艺复兴",
+      "subtitle": "人文主义的觉醒",
+      "timeRange": [1300, 1600],
+      "description": "意大利城邦率先掀起文艺复兴浪潮。达·芬奇、米开朗基罗等天才涌现，人文主义取代神学成为思想主流。古腾堡印刷术加速了知识传播。",
+      "characters": ["da-vinci", "gutenberg"],
+      "events": ["gutenberg-press", "renaissance-florence"],
+      "coverColor": "#d4ac0d"
+    },
+    {
+      "id": "ch4",
+      "number": 4,
+      "title": "宗教改革与大航海",
+      "subtitle": "信仰分裂与新世界",
+      "timeRange": [1500, 1648],
+      "description": "马丁·路德发表九十五条论纲，欧洲宗教格局剧变。三十年战争血洗中欧。与此同时，大航海时代开启，欧洲势力扩展到全球。",
+      "characters": ["luther", "elizabeth-i"],
+      "events": ["ninety-five-theses", "spanish-armada", "thirty-years-war"],
+      "coverColor": "#922b21"
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "title": "启蒙与革命",
+      "subtitle": "理性之光与旧制度的崩溃",
+      "timeRange": [1648, 1815],
+      "description": "伏尔泰、卢梭等启蒙思想家传播理性精神。法国大革命推翻波旁王朝，拿破仑横扫欧洲却最终兵败滑铁卢。维也纳会议重建欧洲秩序。",
+      "characters": ["napoleon", "voltaire"],
+      "events": ["french-revolution", "napoleonic-wars", "battle-of-waterloo"],
+      "coverColor": "#2e86c1"
+    },
+    {
+      "id": "ch6",
+      "number": 6,
+      "title": "民族主义与帝国",
+      "subtitle": "统一、工业化与殖民",
+      "timeRange": [1815, 1914],
+      "description": "德意志和意大利完成统一，工业革命改变社会面貌。欧洲列强瓜分非洲和亚洲，帝国主义矛盾日益激化，巴尔干成为火药桶。",
+      "characters": ["bismarck", "victoria"],
+      "events": ["german-unification", "berlin-conference", "industrial-revolution"],
+      "coverColor": "#b7950b"
+    },
+    {
+      "id": "ch7",
+      "number": 7,
+      "title": "两次世界大战",
+      "subtitle": "毁灭与重生",
+      "timeRange": [1914, 1945],
+      "description": "萨拉热窝枪声引爆一战，四大帝国崩溃。希特勒上台后发动二战，纳粹大屠杀震惊世界。诺曼底登陆扭转战局，柏林最终陷落。",
+      "characters": ["churchill", "hitler"],
+      "events": ["assassination-of-franz-ferdinand", "treaty-of-versailles", "rise-of-hitler", "d-day-normandy", "fall-of-berlin"],
+      "coverColor": "#1b4f72"
+    },
+    {
+      "id": "ch8",
+      "number": 8,
+      "title": "冷战与统一",
+      "subtitle": "铁幕、柏林墙与欧盟",
+      "timeRange": [1945, 1993],
+      "description": "铁幕落下，欧洲分裂为东西两大阵营。柏林墙成为冷战象征。1989年柏林墙倒塌，东欧剧变，两德统一。1993年欧盟成立，欧洲走向一体化。",
+      "characters": ["de-gaulle", "gorbachev"],
+      "events": ["iron-curtain", "berlin-wall-fall", "maastricht-treaty"],
+      "coverColor": "#1a6e3a"
+    }
+  ]
+}

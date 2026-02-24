@@ -1,0 +1,1 @@
+{"id":"d-day-normandy","name":"诺曼底登陆","year":1944,"characters":["churchill"],"importance":"major","narrative":"events/d-day-normandy.md","relatedEvents":["fall-of-berlin"],"scenes":[{"id":"landing","title":"奥马哈海滩","hasDialogue":true}]}

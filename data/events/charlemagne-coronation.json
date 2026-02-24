@@ -1,0 +1,1 @@
+{"id":"charlemagne-coronation","name":"查理曼加冕","year":800,"characters":["charlemagne"],"importance":"major","narrative":"events/charlemagne-coronation.md","relatedEvents":["first-crusade"],"scenes":[{"id":"coronation","title":"圣诞加冕","hasDialogue":true}]}

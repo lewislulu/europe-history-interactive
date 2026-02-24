@@ -1,0 +1,1 @@
+{"id":"industrial-revolution","name":"工业革命","year":1760,"characters":["victoria"],"importance":"major","narrative":"events/industrial-revolution.md","relatedEvents":["german-unification"],"scenes":[{"id":"factory","title":"工厂时代","hasDialogue":true}]}
