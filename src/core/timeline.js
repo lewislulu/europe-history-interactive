@@ -114,9 +114,19 @@ export class Timeline {
       if (!chapter) return;
       this.activeCharacters = [...chapter.characters];
       this.activeEvents = [...chapter.events];
-      // Pad the start by 2 years so character lines have a parallel lead-in
-      // before the first event (avoids lines converging right at the edge)
-      this.activeTimeRange = [chapter.timeRange[0] - 2, chapter.timeRange[1]];
+
+      // Prefer a tighter chapter range based on actual event years
+      const chapterEventYears = this.activeEvents
+        .map((eid) => this.events[eid]?.year)
+        .filter((y) => Number.isFinite(y));
+
+      if (chapterEventYears.length >= 2) {
+        const minY = Math.min(...chapterEventYears);
+        const maxY = Math.max(...chapterEventYears);
+        this.activeTimeRange = [minY - 3, maxY + 3];
+      } else {
+        this.activeTimeRange = [chapter.timeRange[0] - 2, chapter.timeRange[1]];
+      }
     }
 
     this._updateDimensions();
@@ -174,7 +184,11 @@ export class Timeline {
     this.height = rect.height;
 
     const yearSpan = this.activeTimeRange[1] - this.activeTimeRange[0];
-    this.innerWidth = Math.max(yearSpan * 50, this.width * 1.5, 1200);
+    // Adaptive density: chapter/biography should be denser to avoid tiny unreadable nodes
+    let pxPerYear = 50;
+    if (this.currentChapter) pxPerYear = 24;
+    if (this.biographyCharacter) pxPerYear = 18;
+    this.innerWidth = Math.max(yearSpan * pxPerYear, this.width * 1.1, 900);
     this.innerHeight = MARGIN.top + Math.max(this.activeCharacters.length - 1, 0) * LINE_SPACING + MARGIN.bottom + 60;
 
     this.svg
